@@ -11,13 +11,13 @@
 }:
 
 let
-  version = "2.1.355";
+  version = "2.1.357";
 
   platformMap = {
-    x86_64-linux = { suffix = "linux-x64"; hash = "sha256-dMVTjd29usxwH1WtqbSfWyh5CSlnj87+fi4MAzHkjrI="; };
-    aarch64-linux = { suffix = "linux-arm64"; hash = "sha256-kSLngr4a/iR3/GhtOO+CFnCpLVqa4beiSDW/kktNmUc="; };
-    x86_64-darwin = { suffix = "darwin-x64"; hash = "sha256-/pnosV1Wx0EazPKOmK0NcpdVIGkLT2Cf9E4EONc0fsk="; };
-    aarch64-darwin = { suffix = "darwin-arm64"; hash = "sha256-YkL8TIg9YV+kmtBR7+ZLWHm8jVgCUs9eheu2hg7mSFM="; };
+    x86_64-linux = { suffix = "linux-x64"; hash = "sha256-E6CnOx/6xd0CfWrpFxX+LSP1xk1qSN33C3AS+ezl3GI="; };
+    aarch64-linux = { suffix = "linux-arm64"; hash = "sha256-JMZnOnFpQBF0pXvaiI447Sf6DYgjtiFNuckNkHsoV1Q="; };
+    x86_64-darwin = { suffix = "darwin-x64"; hash = "sha256-45HbVia0DlQjvl2/QqtF7csTsjVXCYKGqCJnaBEZF6k="; };
+    aarch64-darwin = { suffix = "darwin-arm64"; hash = "sha256-xI9nvOelbz7hOSLLA8wOXq9c7WC9I7SzZ9nHfm3J0JE="; };
   };
 
   platform = platformMap.${stdenv.hostPlatform.system}
